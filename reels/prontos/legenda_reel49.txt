@@ -1,4 +1,5 @@
-REEL 49 · "O frete grátis que saiu caro" · 14,4 s · sem fala (música em alta pelo app)
+REEL 49 · "O frete grátis que saiu caro" · 18,5 s · voz Thales + legenda da fala (vídeo: reel49_voz_legenda.mp4)
+Ao publicar: ativar o rótulo "Conteúdo gerado por IA" (voz ElevenLabs). Música em alta pelo app, volume baixo sob a voz.
 
 LEGENDA
 "Faltam R$ 19 para frete grátis." 🛒
